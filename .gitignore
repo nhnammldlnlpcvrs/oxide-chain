@@ -1,0 +1,9 @@
+/target/
+chain.json
+.env
+.claude/
+*.key
+*.pem
+.DS_Store
+.vscode/
+.idea/
