@@ -1,0 +1,10 @@
+[
+  {
+    "index": 0,
+    "timestamp": 123456789,
+    "transactions": [],
+    "previous_hash": "0",
+    "nonce": 0,
+    "hash": "genesis_hash_here"
+  }
+]
